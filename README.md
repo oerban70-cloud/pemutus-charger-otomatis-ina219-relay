@@ -10,7 +10,7 @@ terputus, buzzer berbunyi sekali, dan LCD menulis PENUH. Tekan tombol
 resume untuk mulai mengecas lagi.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/HoXGR3M5WSM
 
 ## Komponen
 
